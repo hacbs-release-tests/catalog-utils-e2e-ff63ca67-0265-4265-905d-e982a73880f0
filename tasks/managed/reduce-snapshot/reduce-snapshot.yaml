@@ -136,7 +136,7 @@ spec:
           value: $(params.SINGLE_COMPONENT_CUSTOM_RESOURCE)
         - name: CUSTOM_RESOURCE_NAMESPACE
           value: $(params.SINGLE_COMPONENT_CUSTOM_RESOURCE_NS)
-      image: quay.io/konflux-ci/release-service-utils@sha256:440c27f13adab931460a9371df82d3757b77f7ccc1b7604d737e0c78760a95c9
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:2bce1e3eb6f57f59cedc93a7cf45661ea0390f21c34aae40af86976b6daa951d
       computeResources:
         limits:
           memory: 128Mi
